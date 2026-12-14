@@ -1,0 +1,11 @@
+# 脱敏测试夹具：logs_test.go 用 PEM 头尾包住假串 secret-pem-json / secret-pem-log，
+# 用于验证日志与配置的密钥脱敏，不含任何真实私钥。
+# 前 3 条钉具体提交（历史准确）；后 3 条不带 commit，供上游改动该文件后同一位置仍被误报时使用。
+
+16b1297cf319f3c8c15702cfd194f28c357d396d:src/native/netproxy/internal/module/logs_test.go:private-key:235
+16b1297cf319f3c8c15702cfd194f28c357d396d:src/native/netproxy/internal/module/logs_test.go:pem-private-key:235
+16b1297cf319f3c8c15702cfd194f28c357d396d:src/native/netproxy/internal/module/logs_test.go:pem-private-key:239
+
+src/native/netproxy/internal/module/logs_test.go:private-key:235
+src/native/netproxy/internal/module/logs_test.go:pem-private-key:235
+src/native/netproxy/internal/module/logs_test.go:pem-private-key:239
